@@ -1,7 +1,7 @@
 Proyecto: Nafosa Argentina (Alfalfa y Forraje de la Patagonia S.A., del Grupo Osés), posible cliente de Cono (mi agencia web). Producen y exportan alfalfa curada al sol en megafardos desde su planta de Bahía Blanca.
 Web actual de ellos: alfalfadelapatagonia.com (y la del grupo: nafosa.es) · IG: @_nafosa (es la del grupo; no hay cuenta argentina) · LinkedIn y YouTube: también los del grupo.
 La web nueva es una DEMO para mostrarle al dueño: nafosa.costanzovalentino09.workers.dev (no aparece en Google, y el formulario está en modo muestra: no manda nada).
-El código está en el repo cono (GitHub valenncost/cono), carpeta sitios/nafosa. Los datos y TODOS los textos (español e inglés) se cambian en sitios/nafosa/config.js. Lo pendiente está en notas/nafosa/README.md.
+El código está en el repo nafosa (GitHub valenncost/nafosa). Los datos y TODOS los textos (español e inglés) se cambian en config.js. Lo pendiente está en notas/README.md.
 
 Cómo trabajar conmigo:
 - Hablame en castellano rioplatense, corto y visual. Sin teoría.
